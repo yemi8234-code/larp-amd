@@ -2,6 +2,9 @@ name: Build larp.exe
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/build.yml'
 
 jobs:
   build:
